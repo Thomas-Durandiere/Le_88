@@ -16,5 +16,7 @@
 
 ###> symfony/asset-mapper ###
 /public/assets/
+/public/photos/
+/public/galerie/
 /assets/vendor/
 ###< symfony/asset-mapper ###
